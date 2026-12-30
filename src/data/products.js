@@ -1,34 +1,7 @@
+// Edit phone and accessory prices here.
 export const products = [
-  {
-    id: 1,
-    icon: "📱",
-    category: "Smartphones",
-    name: "Apple iPhone",
-    description: "Premium performance, camera quality, and seamless everyday usability.",
-    price: "From $799",
-  },
-  {
-    id: 2,
-    icon: "📲",
-    category: "Smartphones",
-    name: "Samsung Galaxy",
-    description: "Versatile Android devices with vibrant displays and powerful features.",
-    price: "From $699",
-  },
-  {
-    id: 3,
-    icon: "🤖",
-    category: "Smartphones",
-    name: "Google Pixel",
-    description: "Clean Android experiences with exceptional photography and AI tools.",
-    price: "From $599",
-  },
-  {
-    id: 4,
-    icon: "🔋",
-    category: "Accessories",
-    name: "Essential Accessories",
-    description: "Protective cases, chargers, headphones, and practical mobile upgrades.",
-    price: "From $19",
-  },
-];
+  { name: 'Apple iPhone', price: '$799', text: 'Premium performance, a great camera and years of easy everyday use.' },
+  { name: 'Samsung Galaxy', price: '$699', text: 'Versatile Android phones with bright displays and powerful features.' },
+  { name: 'Google Pixel', price: '$599', text: 'Clean, simple Android with exceptional photography and AI tools.' },
+  { name: 'Accessories', price: '$19', text: 'Protective cases, chargers, headphones and practical upgrades.' },
+]
