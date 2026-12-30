@@ -1,55 +1,23 @@
-function Hero() {
+import { contact } from '../data/content.js'
+import ExplodedPhone from './ExplodedPhone.jsx'
+
+export default function Hero() {
   return (
-    <section className="hero-section" id="home">
-      <div className="hero-content">
-        <p className="eyebrow">Smart devices. Trusted service.</p>
-        <h1>Power your everyday life with better technology.</h1>
-        <p className="hero-copy">
-          Discover premium smartphones, dependable repair services, and practical
-          accessories, all from your local mobile technology specialists.
-        </p>
-
-        <div className="hero-actions">
-          <a className="primary-button" href="#products">
-            Explore products
-          </a>
-          <a className="secondary-button" href="#services">
-            Our services
-          </a>
-        </div>
-
-        <ul className="hero-highlights" aria-label="Store features">
-          <li>New arrivals</li>
-          <li>Expert repairs</li>
-          <li>Friendly support</li>
-        </ul>
-      </div>
-
-      <div className="hero-visual" aria-hidden="true">
-        <div className="device-card device-card-main">
-          <span className="device-notch" />
-          <div className="device-screen">
-            <span className="screen-badge">New</span>
-            <strong>Mobile Experience</strong>
+    <section className="hero" id="home">
+      <div className="wrap hero-grid">
+        <div>
+          <h1>We fix phones. We build what runs on them.</h1>
+          <p className="lead">
+            Phones, repairs and accessories in Brampton, plus websites and mobile apps for local businesses.
+          </p>
+          <div className="actions">
+            <a className="button" href={contact.phones[0].href}>Call {contact.phones[0].label}</a>
+            <a className="button outline" href="#web-design">See website services</a>
           </div>
+          <p className="note">Same-day repair service</p>
         </div>
-        <div className="floating-card floating-card-top">
-          <span>⭐</span>
-          <div>
-            <strong>4.9/5</strong>
-            <small>Customer care</small>
-          </div>
-        </div>
-        <div className="floating-card floating-card-bottom">
-          <span>⚡</span>
-          <div>
-            <strong>Same-day</strong>
-            <small>Repair service</small>
-          </div>
-        </div>
+        <ExplodedPhone />
       </div>
     </section>
-  );
+  )
 }
-
-export default Hero;
